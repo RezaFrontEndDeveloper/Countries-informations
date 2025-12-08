@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Countries-informations/static/css/main.3c70c46d.css",
+    "main.js": "/Countries-informations/static/js/main.7e0e0683.js",
+    "static/js/453.117b0875.chunk.js": "/Countries-informations/static/js/453.117b0875.chunk.js",
+    "index.html": "/Countries-informations/index.html",
+    "main.3c70c46d.css.map": "/Countries-informations/static/css/main.3c70c46d.css.map",
+    "main.7e0e0683.js.map": "/Countries-informations/static/js/main.7e0e0683.js.map",
+    "453.117b0875.chunk.js.map": "/Countries-informations/static/js/453.117b0875.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3c70c46d.css",
+    "static/js/main.7e0e0683.js"
+  ]
+}
