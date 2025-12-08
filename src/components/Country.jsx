@@ -36,7 +36,7 @@ const Country = () => {
         <p className="text-red-600 font-extrabold text-center">{error}</p>
       )}
       {show && (
-        <div className=" shadow-2xl lg:m-10 lg:shadow-2xl rounded-2xl flex flex-col justify-between items-center lg:w-1/2 lg:mx-auto p-10">
+        <div className=" hover:shadow-2xl  lg:m-10 rounded-2xl flex flex-col justify-between items-center lg:w-1/2 lg:mx-auto p-10">
           <h2 className="text-xl m-10">اسم کشور: {show[0].name.common}</h2>
           <img className="rounded-2xl" src={show[0].flags.png} alt="" />
           <p className="m-10 text-lg">
@@ -74,7 +74,7 @@ const Country = () => {
           }}
           type="text"
           name="country"
-          placeholder="نام کشور مورد نظر را وارد نمایید..."
+          placeholder="نام انگلیسی کشور مورد نظر را وارد نمایید..."
           className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition duration-200 placeholder-gray-400"
         />
         <button
